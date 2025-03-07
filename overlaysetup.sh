@@ -1,4 +1,3 @@
 #!/bin/bash
-cd ./overlay_lab
-rm -rf lower upper work merge
-mkdir -p lower upper work merge
+rm -rf ./overlay_lab/{lower,upper,work,merge}
+mkdir -p ./overlay_lab{lower,upper,work,merge}
