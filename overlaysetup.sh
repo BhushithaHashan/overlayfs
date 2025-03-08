@@ -17,6 +17,6 @@ lowerdir=$LOWERDIR,upperdir=$UPPERDIR,workdir=$WORKDIR $MERGE
 echo "Success! Look in $MERGE to see the combined view."
 ls $MERGE
 rm $MERGE/appcode
-ls $LOWER
-ls $UPPER
+ls $LOWERDIR
+ls $UPPERDIR
 echo "Deletion of appcode has not happend in lower layer only white out file on upper owned by root"
