@@ -2,7 +2,7 @@
 
 # 🧠 OverlayFS Linux Laboratory
 
-A hands-on exploration of the **Overlay Filesystem (OverlayFS)**—the magic behind Docker containers and modern cloud infrastructure. This project demonstrates how Linux stacks multiple directories to create a single "merged" view, using **Copy-on-Write (CoW)** and **Whiteout** mechanisms.
+A hands-on exploration of the **Overlay Filesystem (OverlayFS)**.This project demonstrates how Linux stacks multiple directories to create a single "merged" view, using **Copy-on-Write (CoW)** and **Whiteout** mechanisms.
 
 ## 🚀 The Concept: The "Sandwich" Filesystem
 
